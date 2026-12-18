@@ -1,0 +1,36 @@
+rules_version = '2';
+
+// Target ONLY:
+//   Firebase Project: aistudio-517801
+//   Firestore Database: homepaper-municipalities (asia-northeast1)
+//
+// WARNING:
+//   NEVER deploy these rules to (default) or to LinkPlan's database
+//   (ai-studio-android-omnisync-0f259e18-739d-44fb-b753-9f2f65692847).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public read-only catalog of available municipality packs (get & list allowed).
+    match /municipalityCatalog/{municipalityId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Public read-only individual municipality pack payload (schemaVersion 2 compact payloadJson; get ONLY, list forbidden).
+    match /municipalityPacks/{municipalityId} {
+      allow get: if true;
+      allow list, create, update, delete: if false;
+    }
+
+    // Public read-only national official source catalog manifest & 47 prefecture shards (get & list allowed).
+    match /municipalitySourceCatalogPrefectures/{docId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // Deny all other paths by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

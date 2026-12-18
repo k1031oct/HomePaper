@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HomePaper Prototype</string>
+    <string name="widget_name">HomePaper 今日の予定</string>
+    <string name="widget_description">今日または次回のごみ収集日と、直近の期限をホーム画面に表示します。</string>
+</resources>

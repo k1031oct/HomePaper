@@ -1,0 +1,18 @@
+{
+  "municipalityId": "23206-kasugai",
+  "displayName": "愛知県春日井市",
+  "prefecture": "愛知県",
+  "isFictional": false,
+  "sourceName": "春日井市オープンデータ「ごみ収集日一覧（2026年）」",
+  "sourceUrl": "https://www.city.kasugai.lg.jp/shisei/gyousei/jouhoukoukai/opendata/opendatalist.html",
+  "licenseName": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "validFrom": "2026-01-01",
+  "validTo": "2026-12-31",
+  "lastVerifiedAt": "2026-12-16",
+  "packVersion": 1,
+  "packHash": "sha256:6b1de9499f3021b3e38ceadc100b4ac0659ee4847d05f439bcf11bd863567d28",
+  "exceptionsIncluded": true,
+  "updateStatus": "active",
+  "areaCount": 17
+}

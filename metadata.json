@@ -1,0 +1,6 @@
+{
+  "name": "HomePaper Prototype",
+  "description": "賃貸契約・ごみ分別・期限書類を写真取り込みと完全端末内OCR・空間アルゴリズム解析で整理し、期限計算・通知・ホーム画面ウィジェットを端末内完結で管理するアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

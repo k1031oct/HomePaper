@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Unbleached sharp-cornered paper (生成り・鋭角) strictly inside the 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFEAC6"
+        android:pathData="M31,34 H77 V75 H31 Z" />
+    <!-- Single ink horizontal line (墨色の一行・1本のみ) -->
+    <path
+        android:fillColor="#FF1E1E1E"
+        android:pathData="M46,54.2 H62 V55.8 H46 Z" />
+    <!-- Persimmon round magnet (柿色の円) -->
+    <path
+        android:fillColor="#FFEB854C"
+        android:pathData="M54,29 A5,5 0 1,0 54,39 A5,5 0 1,0 54,29 Z" />
+</vector>

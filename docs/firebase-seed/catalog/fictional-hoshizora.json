@@ -1,0 +1,18 @@
+{
+  "municipalityId": "fictional-hoshizora",
+  "displayName": "星空市【架空・形式検証用】",
+  "prefecture": "架空県",
+  "isFictional": true,
+  "sourceName": "HomePaper形式検証用架空データ（実在自治体ではありません）",
+  "sourceUrl": "https://example.invalid/homepaper/fictional-hoshizora",
+  "licenseName": "架空データ・形式検証専用",
+  "licenseUrl": "https://example.invalid/homepaper-fictional-license",
+  "validFrom": "2026-04-01",
+  "validTo": "2027-03-31",
+  "lastVerifiedAt": "2026-12-16",
+  "packVersion": 1,
+  "packHash": "sha256:c63cee92ac4f71cc74cba0caf3f356e316a9a7a54e32b7f2ad145c72350c111d",
+  "exceptionsIncluded": true,
+  "updateStatus": "active",
+  "areaCount": 3
+}
