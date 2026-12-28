@@ -1,26 +1,31 @@
-# HomePaper Prototype
+# HomePaper
 
-HomePaper is a prototype Android app for household paper notices, such as municipal garbage-collection schedules. It lets you photograph and OCR those notices, search them, and turn confirmed rules into a schedule with notifications.
+家庭向けの紙のお知らせ（自治体のゴミ収集日など）を管理する Android アプリです。お知らせを撮影してOCRで取り込み、確認したルールをスケジュール化して通知します。
 
-## Main features
+## 主な機能
 
-- A fixed registration board with three entry points: take a photo (撮る), write as text (テキストで書く), and municipality data (自治体データ)
-- Import of municipality data packs
-- Text-based entry of collection suspensions and rescheduled collections (休止・振替)
-- A "today's garbage" home-screen widget (今日のごみ)
-- On-device OCR
-- Backup to Google Drive appdata
+- 固定の登録ボード（入口は3つ：撮る／テキストで書く／自治体データ）
+- 自治体データパックの取り込み
+- 収集の休止・振替をテキストで登録
+- ホーム画面ウィジェット「今日のごみ」
+- 端末内OCR（ML Kit）
+- Google Drive appdata へのバックアップ
 
-## Technology
+## 技術構成
 
 - Kotlin / Jetpack Compose
-- ML Kit on-device OCR
+- ML Kit 端末内OCR
 - Room
 - Jetpack Glance
 
-## Current status
+## 現在の状態
 
-- Prototype stage
-- Package: `app.homepaper.prototype`
-- versionCode 12, versionName "12.0"
-- Some items have not yet been verified on a physical device.
+- versionCode 12（versionName "12.0"）、パッケージ： `app.homepaper.prototype`
+- 実機での動作確認済み。個人ライブラリには公開済みで、Google Play 公開は準備中
+
+## リポジトリ構成
+
+- `app/` — Android アプリ本体
+- `docs/firebase-seed/` — Firebase 用シードデータ
+- `public/` — 静的アセット
+- `metadata.json` — Google AI Studio 由来のプロジェクトメタデータ
